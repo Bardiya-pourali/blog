@@ -10,7 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-uploads/*
+uploads
+.env
 *.local
 
 # Editor directories and files
